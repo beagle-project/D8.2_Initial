@@ -1,0 +1,34 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data
+Data
+
+#Backups
+backup-20261221-191712
+before-docs-20261221-192017
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Development tools
+.ruff_cache/
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
